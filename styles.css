@@ -1,0 +1,76 @@
+body{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Roboto;
+    gap:20px;
+}
+
+h1{
+    font-family: Roboto;
+    margin:0px;
+}
+
+.title{
+    font-size:50px;
+    font-weight: 700;
+}
+
+.gameContainer{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.checkBoxes{
+    display:flex;
+    justify-content: center;
+    gap:50px;
+}
+
+.checkBoxContainer{
+    max-width: 50px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 700;
+}
+
+.checkbox{
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    border-color: black;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.checkbox:checked {
+    background-color: black;
+}
+
+.mainContainer{
+    border-color: black;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 8px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    gap:20px;
+}
+
+.kanaDisplay{
+    font-size: 100px;
+    padding:0px;
+    margin:0px;
+}
+
+.kanaInput{
+    font-size:25px;
+    width:75px;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <h1 class="title">Kana Game!</h1>
+
+    <div class="mainContainer">
+        <div class="gameContainer">
+            <h1 class="kanaDisplay"></h1>
+            <input class="kanaInput">
+        </div>
+
+        <div class="checkBoxes">
+            <div class="checkBoxContainer">
+                <p>Hiragana</p>
+                <input class="checkbox" type="checkbox" id="h">
+            </div>
+            <div class="checkBoxContainer">
+                <p>Katakana</p>
+                <input class="checkbox" type="checkbox" id="k">
+            </div>
+            <div class="checkBoxContainer">
+                <p>Modified Hiragana</p>
+                <input class="checkbox" type="checkbox" id="mh">
+            </div>
+            <div class="checkBoxContainer">
+                <p>Modified Katakana</p>
+                <input class="checkbox" type="checkbox" id="mk">
+            </div>
+        </div>
+
+
+        <p>Press enter to submit answer</p>
+        <p class="incorrectAnswerText"></p>
+    </div>
+
+    <h1 class="score">Score: 0</h1>
+    <h1 class="highScore">High Score: 0</h1>
+
+<script src="game.js"></script>
+
+</body>
+</html>
